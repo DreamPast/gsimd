@@ -1,0 +1,18 @@
+# editor
+.vscode/
+
+# build artifacts
+/target
+/temp_bench
+
+# Rust package manager
+.cargo/
+Cargo.lock
+
+# Python
+__pycache__/
+
+# AI agents
+.ocx
+.opencode
+.agents
